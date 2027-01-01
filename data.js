@@ -4,10 +4,10 @@
  * - index.html 은 window.FH_DATA.items / window.FH_DATA.baseDate 를 읽습니다.
  */
 window.FH_DATA = {
-  baseDate: '2026-12-31',
+  baseDate: '2027-01-01',
   items: [
     /* ================= 교수 초빙 (4) ================= */
-    { id:'jeonbuk-p', cat:'professor', region:'jeolla', status:'open', rank:1, dday:'D-4', tone:'amber',
+    { id:'jeonbuk-p', cat:'professor', region:'jeolla', status:'open', rank:1, dday:'D-3', tone:'red',
       heading:'전북대학교 농업생명과학대학 초빙교원 1차 (산림환경과학과)',
       sub:'농업생명과학대학 초빙교원 1차 · 산림환경과학과 4명 등',
       rowTitle:'전북대학교 농업생명과학대학 초빙교원 1차',
@@ -22,7 +22,7 @@ window.FH_DATA = {
       ],
       url:'https://jobs.ac.kr/recruit-detail/2017538', source:'JOBS.ac.kr' },
 
-    { id:'cheongam', cat:'professor', region:'jeolla', status:'open', rank:2, dday:'D-5', tone:'amber',
+    { id:'cheongam', cat:'professor', region:'jeolla', status:'open', rank:2, dday:'D-4', tone:'amber',
       heading:'청암대학교 앵커사업단 연구교원 (정원산업·치유산업)',
       sub:'정원산업·치유산업 분야 1명 · 산림학·치유농업학 등 석사 이상',
       rowTitle:'청암대학교 앵커사업단 연구교원 (정원·치유산업)',
@@ -38,7 +38,7 @@ window.FH_DATA = {
       ],
       url:'https://jobs.ac.kr/recruit-detail/2016109', source:'JOBS.ac.kr' },
 
-    { id:'dgu', cat:'professor', region:'gyeongsang', status:'open', rank:3, dday:'D-6', tone:'amber',
+    { id:'dgu', cat:'professor', region:'gyeongsang', status:'open', rank:3, dday:'D-5', tone:'amber',
       heading:'대구한의대학교 치유산업학과 정년트랙 전임교원',
       sub:'치유산업학과 정년트랙 전임교원 1명 · 박사 이상 (우대: 강의경력 3년 이상)',
       rowTitle:'대구한의대학교 치유산업학과 정년트랙 전임교원',
@@ -69,8 +69,8 @@ window.FH_DATA = {
       ],
       url:'https://www.jinhakpro.com/recruit/50521', source:'진학프로' },
 
-    /* ================= 강사 초빙 (2) ================= */
-    { id:'jeonbuk-l', cat:'lecturer', region:'jeolla', status:'open', rank:4, dday:'D-4', tone:'amber',
+    /* ================= 강사 초빙 (3) ================= */
+    { id:'jeonbuk-l', cat:'lecturer', region:'jeolla', status:'open', rank:4, dday:'D-3', tone:'red',
       heading:'전북대학교 농업생명과학대학 강사 1차',
       sub:'농업생명과학대학 강사 1차 · 산림환경과학과 2명·목재응용과학과 1명',
       rowTitle:'전북대학교 농업생명과학대학 강사 1차',
@@ -85,7 +85,23 @@ window.FH_DATA = {
       ],
       url:'https://tiokorea.com/p/38915', source:'티오코리아' },
 
-    { id:'chungbuk', cat:'lecturer', region:'chungcheong', status:'open', rank:5, dday:'D-5', tone:'amber',
+    { id:'jeonbuk-eco', cat:'lecturer', region:'jeolla', status:'open', rank:4.5, dday:'D-3', tone:'red',
+      heading:'전북대학교 환경생명자원대학 강사·겸임교원 1차 (생태조경디자인학과)',
+      sub:'생태조경디자인학과 강사 2명·겸임교원 2명 (2027-1학기)',
+      rowTitle:'전북대학교 생태조경디자인학과 강사·겸임 1차',
+      rowSub:'강사 2명 · 겸임 2명 · 박사↑ (석사+경력 4년↑)',
+      period:'2026.12.28 ~ 2027.01.04 18:00',
+      dlLabel:'접수기간', dlValue:'2026.12.28 ~ 2027.01.04 18:00',
+      facts:[
+        ['지역','전라'],
+        ['소속','환경생명자원대학 생태조경디자인학과'],
+        ['모집','강사 2명 · 겸임교원 2명'],
+        ['자격','박사학위 소지자 (석사는 경력 4년 이상 예외)'],
+        ['접수기간','2026.12.28 ~ 2027.01.04 18:00']
+      ],
+      url:'https://www.jinhakpro.com/recruit/52487', source:'진학프로' },
+
+    { id:'chungbuk', cat:'lecturer', region:'chungcheong', status:'open', rank:5, dday:'D-4', tone:'amber',
       heading:'충북대학교 2027-1학기 강사 공개채용',
       sub:'118개 분야 128명 (일반 100·교원대체 28·학문후속세대 10)',
       rowTitle:'충북대학교 2027-1학기 강사 공개채용',
@@ -100,8 +116,39 @@ window.FH_DATA = {
       ],
       url:'https://www.cbnu.ac.kr/www/selectBbsNttView.do?key=817&bbsNo=8&nttNo=172735', source:'충북대 채용 게시판' },
 
-    /* ================= 센터·현장 (11) ================= */
-    { id:'pinokio', cat:'center', region:'gangwon', status:'open', rank:6, dday:'D-10', tone:'',
+    /* ================= 센터·현장 (13) ================= */
+    { id:'nowon-center', cat:'center', region:'capital', status:'open', rank:5.5, dday:'D-4', tone:'amber',
+      heading:'[수도권] 서울 노원구 산림치유센터 시간선택제임기제 공무원',
+      sub:'마급(9급 상당) 1명 · 센터 이용객 관리·행정·정원·시설 유지',
+      rowTitle:'[수도권] 서울 노원구 산림치유센터 임기제 (운영관리)',
+      rowSub:'마급 1명 · 방문/우편 등기(18시 도착분)',
+      period:'2026.12.30 ~ 2027.01.05 18:00',
+      dlLabel:'접수기간', dlValue:'2026.12.30 ~ 2027.01.05 18:00',
+      facts:[
+        ['지역','서울 노원구'],
+        ['기관','서울특별시 노원구 산림치유센터'],
+        ['모집','시간선택제임기제 마급 1명 (운영관리)'],
+        ['자격','관련 실무경력 1년 이상 또는 관련 분야 고졸 이상'],
+        ['접수방법','방문 또는 우편 등기 (마감일 18시 도착분 · 문의 02-2116-0547)']
+      ],
+      url:'https://www.gojobs.go.kr/apmView.do?empmnsn=402937', source:'나라일터' },
+
+    { id:'anyang-forest', cat:'center', region:'capital', status:'open', rank:6.5, dday:'D-7', tone:'',
+      heading:'[수도권] 안양시 2027년 산림관리분야 기간제근로자',
+      sub:'유아숲체험원 2명 · 안양수목원 4명 · 산림재난대응단 3명',
+      rowTitle:'[수도권] 안양시 산림관리분야 기간제 (9명)',
+      rowSub:'유아숲 2 · 안양수목원 4 · 산림재난 3 · 1/7~1/8 접수',
+      period:'2027.01.07 09:00 ~ 2027.01.08 18:00',
+      dlLabel:'접수기간', dlValue:'2027.01.07 09:00 ~ 2027.01.08 18:00',
+      facts:[
+        ['지역','경기 안양시'],
+        ['모집','유아숲체험원 2명 · 안양수목원 4명 · 산림재난대응단 3명'],
+        ['접수기간','2027.01.07 09:00 ~ 2027.01.08 18:00'],
+        ['문의','안양시청 정원도시과 산림휴양팀 031-8045-2613']
+      ],
+      url:'https://m.anyang.go.kr/5060/selectBbsNttView.do?bbsNo=2064&key=4973&nttNo=466610', source:'안양시청' },
+
+    { id:'pinokio', cat:'center', region:'gangwon', status:'open', rank:6, dday:'D-9', tone:'',
       heading:'[강원] 피노키오숲영농조합법인 산림복지전문가',
       sub:'원주·홍천·횡성·춘천·평창 · 산림복지전문가(치유 1급 등)',
       rowTitle:'[강원] 피노키오숲영농조합법인 산림복지전문가',
@@ -115,7 +162,7 @@ window.FH_DATA = {
       ],
       url:'https://forestjobs.fowi.or.kr/jobs/board/boardDetailView.do?brdSeq=20261212003&brdTpCd=005', source:'산림복지 전문업 지원 시스템' },
 
-    { id:'lifeforest', cat:'center', region:'capital', status:'open', rank:7, dday:'D-15', tone:'',
+    { id:'lifeforest', cat:'center', region:'capital', status:'open', rank:7, dday:'D-14', tone:'',
       heading:'[수도권] 생명의치유숲 산림교육전문가·산림치유지도사',
       sub:'서울·경기 · 산림교육전문가·산림치유지도사',
       rowTitle:'[수도권] 생명의치유숲 산림교육전문가·산림치유지도사',
