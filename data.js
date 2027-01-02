@@ -4,10 +4,10 @@
  * - index.html 은 window.FH_DATA.items / window.FH_DATA.baseDate 를 읽습니다.
  */
 window.FH_DATA = {
-  baseDate: '2027-01-01',
+  baseDate: '2027-01-02',
   items: [
     /* ================= 교수 초빙 (4) ================= */
-    { id:'jeonbuk-p', cat:'professor', region:'jeolla', status:'open', rank:1, dday:'D-3', tone:'red',
+    { id:'jeonbuk-p', cat:'professor', region:'jeolla', status:'open', rank:1, dday:'D-2', tone:'red',
       heading:'전북대학교 농업생명과학대학 초빙교원 1차 (산림환경과학과)',
       sub:'농업생명과학대학 초빙교원 1차 · 산림환경과학과 4명 등',
       rowTitle:'전북대학교 농업생명과학대학 초빙교원 1차',
@@ -22,7 +22,7 @@ window.FH_DATA = {
       ],
       url:'https://jobs.ac.kr/recruit-detail/2017538', source:'JOBS.ac.kr' },
 
-    { id:'cheongam', cat:'professor', region:'jeolla', status:'open', rank:2, dday:'D-4', tone:'amber',
+    { id:'cheongam', cat:'professor', region:'jeolla', status:'open', rank:2, dday:'D-3', tone:'red',
       heading:'청암대학교 앵커사업단 연구교원 (정원산업·치유산업)',
       sub:'정원산업·치유산업 분야 1명 · 산림학·치유농업학 등 석사 이상',
       rowTitle:'청암대학교 앵커사업단 연구교원 (정원·치유산업)',
@@ -38,7 +38,7 @@ window.FH_DATA = {
       ],
       url:'https://jobs.ac.kr/recruit-detail/2016109', source:'JOBS.ac.kr' },
 
-    { id:'dgu', cat:'professor', region:'gyeongsang', status:'open', rank:3, dday:'D-5', tone:'amber',
+    { id:'dgu', cat:'professor', region:'gyeongsang', status:'open', rank:3, dday:'D-4', tone:'amber',
       heading:'대구한의대학교 치유산업학과 정년트랙 전임교원',
       sub:'치유산업학과 정년트랙 전임교원 1명 · 박사 이상 (우대: 강의경력 3년 이상)',
       rowTitle:'대구한의대학교 치유산업학과 정년트랙 전임교원',
@@ -69,8 +69,8 @@ window.FH_DATA = {
       ],
       url:'https://www.jinhakpro.com/recruit/50521', source:'진학프로' },
 
-    /* ================= 강사 초빙 (3) ================= */
-    { id:'jeonbuk-l', cat:'lecturer', region:'jeolla', status:'open', rank:4, dday:'D-3', tone:'red',
+    /* ================= 강사 초빙 (6) ================= */
+    { id:'jeonbuk-l', cat:'lecturer', region:'jeolla', status:'open', rank:4, dday:'D-2', tone:'red',
       heading:'전북대학교 농업생명과학대학 강사 1차',
       sub:'농업생명과학대학 강사 1차 · 산림환경과학과 2명·목재응용과학과 1명',
       rowTitle:'전북대학교 농업생명과학대학 강사 1차',
@@ -85,7 +85,7 @@ window.FH_DATA = {
       ],
       url:'https://tiokorea.com/p/38915', source:'티오코리아' },
 
-    { id:'jeonbuk-eco', cat:'lecturer', region:'jeolla', status:'open', rank:4.5, dday:'D-3', tone:'red',
+    { id:'jeonbuk-eco', cat:'lecturer', region:'jeolla', status:'open', rank:4.5, dday:'D-2', tone:'red',
       heading:'전북대학교 환경생명자원대학 강사·겸임교원 1차 (생태조경디자인학과)',
       sub:'생태조경디자인학과 강사 2명·겸임교원 2명 (2027-1학기)',
       rowTitle:'전북대학교 생태조경디자인학과 강사·겸임 1차',
@@ -101,7 +101,7 @@ window.FH_DATA = {
       ],
       url:'https://www.jinhakpro.com/recruit/52487', source:'진학프로' },
 
-    { id:'chungbuk', cat:'lecturer', region:'chungcheong', status:'open', rank:5, dday:'D-4', tone:'amber',
+    { id:'chungbuk', cat:'lecturer', region:'chungcheong', status:'open', rank:5, dday:'D-3', tone:'red',
       heading:'충북대학교 2027-1학기 강사 공개채용',
       sub:'118개 분야 128명 (일반 100·교원대체 28·학문후속세대 10)',
       rowTitle:'충북대학교 2027-1학기 강사 공개채용',
@@ -116,8 +116,54 @@ window.FH_DATA = {
       ],
       url:'https://www.cbnu.ac.kr/www/selectBbsNttView.do?key=817&bbsNo=8&nttNo=172735', source:'충북대 채용 게시판' },
 
-    /* ================= 센터·현장 (13) ================= */
-    { id:'nowon-center', cat:'center', region:'capital', status:'open', rank:5.5, dday:'D-4', tone:'amber',
+    { id:'hanbat-l', cat:'lecturer', region:'chungcheong', status:'upcoming', rank:5.2, dday:'D-6', tone:'',
+      heading:'국립한밭대학교 2027-1학기 제1차 강사 공개채용',
+      sub:'2027.01.04 접수 시작 · 세부 분야 첨부파일(xlsx) 확인 필요',
+      rowTitle:'국립한밭대학교 2027-1학기 제1차 강사 공채',
+      rowSub:'1/4 10:00 ~ 1/8 18:00 · 세부 분야 xlsx 확인 필요',
+      period:'2027.01.04 10:00 ~ 2027.01.08 18:00',
+      dlLabel:'접수기간', dlValue:'2027.01.04 10:00 ~ 2027.01.08 18:00',
+      facts:[
+        ['지역','대전 (충청)'],
+        ['모집','2027학년도 1학기 제1차 강사 공개채용'],
+        ['접수기간','2027.01.04 10:00 ~ 2027.01.08 18:00'],
+        ['안내','세부 모집분야는 첨부 xlsx 및 KORUS에서 확인 필요']
+      ],
+      url:'https://hanbat.ac.kr/bbs/BBSMSTR_000000000050/view.do?nttId=B000000173420Ul1tS1l', source:'국립한밭대' },
+
+    { id:'kongju-l', cat:'lecturer', region:'chungcheong', status:'upcoming', rank:5.3, dday:'D-6', tone:'',
+      heading:'국립공주대학교 2027-1학기 강사 정기채용 (1차)',
+      sub:'149개 분야 183명 · 세부 분야 첨부파일(xlsx) 확인 필요',
+      rowTitle:'국립공주대학교 2027-1학기 강사 1차 (183명)',
+      rowSub:'149개 분야 183명 · 세부 분야 xlsx 확인 필요',
+      period:'2027.01.04 09:00 ~ 2027.01.08 18:00',
+      dlLabel:'접수기간', dlValue:'2027.01.04 09:00 ~ 2027.01.08 18:00',
+      facts:[
+        ['지역','충남 공주 (충청)'],
+        ['모집','149개 분야 183명'],
+        ['접수기간','2027.01.04 09:00 ~ 2027.01.08 18:00'],
+        ['안내','세부 모집분야는 첨부 xlsx 및 KORUS(kongju.korus.kr) 확인 필요']
+      ],
+      url:'https://www.kongju.ac.kr/bbs/KNU/2165/437669/artclView.do', source:'국립공주대' },
+
+    { id:'snu-iat-l', cat:'lecturer', region:'capital', status:'upcoming', rank:5.4, dday:'D-8', tone:'',
+      heading:'서울대학교 국제농업기술대학원 강사 (그린에코시스템공학)',
+      sub:'1명 · 국제농업기술 빅데이터 분석 (영어 강의 · 연구년 대체)',
+      rowTitle:'서울대 국제농업기술대학원 강사 (1명)',
+      rowSub:'그린에코시스템공학 · 영어 강의 · 1/4~1/10 접수',
+      period:'2027.01.04 00:00 ~ 2027.01.10 23:59',
+      dlLabel:'접수기간', dlValue:'2027.01.04 00:00 ~ 2027.01.10 23:59',
+      facts:[
+        ['지역','서울/평창'],
+        ['소속','국제농업기술대학원 국제농업기술학과'],
+        ['분야','그린에코시스템공학 1명 (빅데이터 분석·영어 강의)'],
+        ['자격','박사 또는 학사+교육·연구경력 2년 이상'],
+        ['접수기간','2027.01.04 00:00 ~ 2027.01.10 23:59']
+      ],
+      url:'https://www.jinhakpro.com/recruit/52831', source:'진학프로' },
+
+    /* ================= 센터·현장 (16) ================= */
+    { id:'nowon-center', cat:'center', region:'capital', status:'open', rank:5.5, dday:'D-3', tone:'red',
       heading:'[수도권] 서울 노원구 산림치유센터 시간선택제임기제 공무원',
       sub:'마급(9급 상당) 1명 · 센터 이용객 관리·행정·정원·시설 유지',
       rowTitle:'[수도권] 서울 노원구 산림치유센터 임기제 (운영관리)',
@@ -133,7 +179,7 @@ window.FH_DATA = {
       ],
       url:'https://www.gojobs.go.kr/apmView.do?empmnsn=402937', source:'나라일터' },
 
-    { id:'anyang-forest', cat:'center', region:'capital', status:'open', rank:6.5, dday:'D-7', tone:'',
+    { id:'anyang-forest', cat:'center', region:'capital', status:'upcoming', rank:6.5, dday:'D-6', tone:'',
       heading:'[수도권] 안양시 2027년 산림관리분야 기간제근로자',
       sub:'유아숲체험원 2명 · 안양수목원 4명 · 산림재난대응단 3명',
       rowTitle:'[수도권] 안양시 산림관리분야 기간제 (9명)',
@@ -148,7 +194,52 @@ window.FH_DATA = {
       ],
       url:'https://m.anyang.go.kr/5060/selectBbsNttView.do?bbsNo=2064&key=4973&nttNo=466610', source:'안양시청' },
 
-    { id:'pinokio', cat:'center', region:'gangwon', status:'open', rank:6, dday:'D-9', tone:'',
+    { id:'seocheon-eval', cat:'center', region:'chungcheong', status:'upcoming', rank:6.6, dday:'D-11', tone:'',
+      heading:'[충청] 서천군 치유의 숲·문수산 유아숲 제안서 평가위원 (후보자)',
+      sub:'21명 이상 모집 (추첨 7명) · 산림·산림복지·산림휴양 전문가',
+      rowTitle:'[충청] 서천군 치유의 숲 평가위원 후보자',
+      rowSub:'전국 모집 · 전임강사↑/박사+경력1년↑ · 1/4~1/13',
+      period:'2027.01.04 00:00 ~ 2027.01.13 18:00',
+      dlLabel:'접수기간', dlValue:'2027.01.04 00:00 ~ 2027.01.13 18:00',
+      facts:[
+        ['지역','충남 서천군 (모집지역: 전국)'],
+        ['모집','제안서 평가 예비위원 21명 이상 (7명 추첨)'],
+        ['자격','대학 전임강사↑, 박사/기술사+경력 1년↑, 7급↑ 공무원 등'],
+        ['접수기간','2027.01.04 ~ 2027.01.13 18:00 (방문·우편·이메일)']
+      ],
+      url:'https://www.jinhakpro.com/recruit/52852', source:'진학프로' },
+
+    { id:'partyforet-2027', cat:'center', region:'capital', status:'open', rank:6.7, dday:'D-13', tone:'',
+      heading:'[수도권] 숲파티포레 2027 산림교육전문가 위탁강사 모집',
+      sub:'서울·경기 전 지역 · 숲해설가·유아숲지도사 (신입·경력 무관)',
+      rowTitle:'[수도권] 숲파티포레 산림교육전문가 위탁강사',
+      rowSub:'서울·경기 · 숲해설가·유아숲지도사 · ~1/15 이메일',
+      period:'2026.12.31 ~ 2027.01.15',
+      dlLabel:'접수기간', dlValue:'2026.12.31 ~ 2027.01.15',
+      facts:[
+        ['지역','서울·경기 전 지역'],
+        ['모집','산림교육전문가 (숲해설가·유아숲지도사) 00명'],
+        ['자격','해당 자격증 소지자 (신입·경력 모두 가능)'],
+        ['접수방법','이메일 partyforet21@naver.com (입찰 참여용 사전 모집)']
+      ],
+      url:'https://forestjobs.fowi.or.kr/jobs/board/boardDetailView.do?brdSeq=20261231001&brdTpCd=005', source:'산림복지 전문업 지원 시스템' },
+
+    { id:'soopenhue-2027', cat:'center', region:'capital', status:'open', rank:6.8,
+      heading:'[수도권] 숲엔휴협동조합 2027 산림교육전문가 (숲해설가·유아숲)',
+      sub:'서울 · 2027년 산림교육전문가 모집 (상세 일정 첨부파일 확인)',
+      rowTitle:'[수도권] 숲엔휴협동조합 산림교육전문가',
+      rowSub:'서울 · 숲해설가·유아숲지도사 · 등록 12/31',
+      period:'등록 2026.12.31',
+      dlLabel:'등록일', dlValue:'2026.12.31',
+      facts:[
+        ['지역','서울'],
+        ['기관','숲엔휴협동조합'],
+        ['모집','산림교육전문가 (숲해설가·유아숲지도사)'],
+        ['안내','세부 마감일·자격은 원문 첨부 PDF/포스터 확인 필요']
+      ],
+      url:'https://forestjobs.fowi.or.kr/jobs/board/boardDetailView.do?brdSeq=20261231003&brdTpCd=005', source:'산림복지 전문업 지원 시스템' },
+
+    { id:'pinokio', cat:'center', region:'gangwon', status:'open', rank:6, dday:'D-8', tone:'',
       heading:'[강원] 피노키오숲영농조합법인 산림복지전문가',
       sub:'원주·홍천·횡성·춘천·평창 · 산림복지전문가(치유 1급 등)',
       rowTitle:'[강원] 피노키오숲영농조합법인 산림복지전문가',
@@ -162,7 +253,7 @@ window.FH_DATA = {
       ],
       url:'https://forestjobs.fowi.or.kr/jobs/board/boardDetailView.do?brdSeq=20261212003&brdTpCd=005', source:'산림복지 전문업 지원 시스템' },
 
-    { id:'lifeforest', cat:'center', region:'capital', status:'open', rank:7, dday:'D-14', tone:'',
+    { id:'lifeforest', cat:'center', region:'capital', status:'open', rank:7, dday:'D-13', tone:'',
       heading:'[수도권] 생명의치유숲 산림교육전문가·산림치유지도사',
       sub:'서울·경기 · 산림교육전문가·산림치유지도사',
       rowTitle:'[수도권] 생명의치유숲 산림교육전문가·산림치유지도사',
